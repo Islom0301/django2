@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product.html</title>
+</head>
+<body>
+
+{% for product in products %}
+    <h1>{{ product.title }}</h1>
+    <p>{{ product.brand }}</p>
+    <p>{{ product.description }}</p>
+    <p>{{ product.price }}</p>
+    <p>{{ product.created_at }}</p>
+{% endfor %}
+
+
+
+
+</body>
+</html>
